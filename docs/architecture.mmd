@@ -1,0 +1,25 @@
+flowchart TD
+    Goal["Natural-language research goal"] --> Planner["Groq planner"]
+    Planner --> Plan["Visible execution plan"]
+    Plan --> Agent["LangGraph execution agent"]
+
+    Agent -->|Dynamic tool selection| Tools["Available tools"]
+    Tools --> Search["web_search - Tavily"]
+    Tools --> Reader["web_reader - webpage"]
+    Tools --> Calculator["calculator - AST"]
+
+    Search --> Result["Structured ToolResult"]
+    Reader --> Result
+    Calculator --> Result
+
+    Result --> Recovery["Retry and recovery evaluation"]
+    Recovery -->|Failure guidance| Agent
+    Result --> Sources["Collected URLs and evidence"]
+    Sources --> Agent
+
+    Agent -->|Complete or execution limit| Reporter["Groq report generator"]
+    Reporter --> Report["Validated structured report"]
+    Report --> Markdown["Markdown report"]
+    Report --> JSON["JSON report"]
+    Result --> ExecutionLog["JSON execution log"]
+    Recovery --> ExecutionLog

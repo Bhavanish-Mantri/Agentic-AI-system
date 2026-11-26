@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+outputs/*.md
+outputs/*.json
+outputs/*.log
+.pytest_cache/
+.DS_Store
+*.tmp
+*.bak
+*.zip

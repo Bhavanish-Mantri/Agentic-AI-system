@@ -1,0 +1,75 @@
+{
+  "goal": "Compare the annual revenue of NVIDIA and AMD for their respective fiscal years 2025. Find the figures from reliable sources, calculate the absolute revenue difference using the calculator tool, and explain the comparison.",
+  "executive_summary": "NVIDIA’s FY 2025 revenue was $130.5 billion, while AMD’s was $34.6 billion. The absolute difference is $95.9 billion, with NVIDIA earning about 3.8 times more revenue than AMD.",
+  "key_findings": [
+    "NVIDIA FY 2025 revenue: $130.5 billion.",
+    "AMD FY 2025 revenue: $34.6 billion.",
+    "Absolute revenue difference: $95.9 billion.",
+    "NVIDIA’s revenue is approximately 3.8 times AMD’s."
+  ],
+  "detailed_analysis": "The FY 2025 revenue for NVIDIA was reported as $130.5 billion in the company’s official press release dated February 27 2025, which was captured by the web_reader tool from the Yahoo Finance article. AMD’s FY 2025 revenue was reported as $34.6 billion in its official press release dated February 3 2026, also captured by web_reader from the AMD newsroom page. Using the calculator tool, the absolute difference between the two revenues was computed as 95.9 billion dollars. NVIDIA’s revenue is therefore $95.9 billion higher than AMD’s, representing roughly 3.8 times the amount. This disparity reflects NVIDIA’s larger scale in high‑growth AI and data‑center markets compared to AMD’s focus on CPUs, GPUs for gaming, and data‑center workloads.",
+  "calculations": [
+    "130.5-34.6 = 95.9"
+  ],
+  "sources": [
+    {
+      "title": "2025 NVIDIA Corporation Annual Review",
+      "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2025/annual/NVIDIA-2025-Annual-Report.pdf",
+      "snippet": "Revenue for fiscal year 2025 was $130.5 billion, up 114% from a year ago.\nData Center revenue for fiscal year 2025 was up 142% from a year ago. The strong year-on-year growth was driven by demand for our Hopper architecture accelerated computing platform used for large language models, recommendatio",
+      "evidence_type": "search_snippet"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025",
+      "url": "https://finance.yahoo.com/news/nvidia-announces-financial-results-fourth-212000223.html?fr=sycsrp_catchall",
+      "snippet": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025\nOops, something went wrong\nSkip to navigation\nSkip to main content\nSkip to right column\nThis is a paid press release. Contact the press release distributor directly with any inquiries.\nNVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025\nNVIDIA\nFebruary 27, 2025\n19 min read\nNVDA\n-2.68%\nNVIDIA\nNVIDIA corporate headquarters\nNVIDIA corporate headquarters in Silicon Valley\nRecord quarterly revenue of $39.3 billion, up 12% from Q3 and up 78% from a year ago\nRecord quarterly Data Center revenue of $35.6 billion, up 16% from Q3 and up 93% from a year ago\nRecord full-year revenue of $130.5 billion, up 114%\nSANTA CLARA, Calif., Feb. 26, 2025 (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue for the fourth quarter ended January 26, 2025, of $39.3 billion, up 12% from the previous quarter and up 78% from a year ago.\nFor the quarter, GAAP earnings per diluted share was $0.89, up 14% from the previous quarter and up 82% from a year ago. Non-GAAP earnings per diluted share was $0.89, up 10% from the previous quarter and up 71% from a year ago.\nFor fiscal 2025, revenue was $130.5 billion, up 114% from a year ago. GAAP earnings per diluted share was $2.94, up 147% from a year ago. Non-GAAP earnings per diluted share was $2.99, up 130% from a year ago.\n\"Demand for Blackwell is amazing as reasoning AI adds another scaling law — increasing compute for training makes models smarter and increasing compute for long thinking makes the answer smarter,\" said Jensen Huang, founder and CEO of NVIDIA.\n\"We've successfully ramped up the massive-scale production of Blackwell AI supercomputers, achieving billions of dollars in sales in its first quarter. AI is advancing at light speed as agentic AI and physical AI set the stage for the next wave of AI to revolutionize the largest industries.\"\nNVIDIA will pay its next quarterly cash dividend of $0.01 per share on April 2, 2025, to all shareholders of record on March 12, 2025.\nQ4 Fiscal 2025 Summary\nGAAP\n($ in millions, except earnings\nper share)\nQ4 FY25\nQ3 FY25\nQ4 FY24\nQ/Q\nY/Y\nRevenue\n$39,331\n$35,082\n$22,103\nUp 12%\nUp 78%\nGross margin\n73.0%\n74.6%\n76.0%\nDown 1.6 pts\nDown 3.0 pts\nOperating expenses\n$4,689\n$4,287\n$3,176\nUp 9%\nUp 48%\nOperating income\n$24,034\n$21,869\n$13,615\nUp 10%\nUp 77%\nNet income\n$22,091\n$19,309\n$12,285\nUp 14%\nUp 80%\nDiluted earnings per share*\n$0.89\n$0.78\n$0.49\nUp 14%\nUp 82%\nNon-GAAP\n($ in millions, except earnings\nper sha\n...[truncated]",
+      "evidence_type": "webpage_content"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+      "snippet": "For fiscal 2025, revenue was $130.5 billion, up 114% from a year ago. GAAP earnings per diluted share was $2.94, up 147% from a year ago. Non-GAAP earnings per diluted share was $2.99, up 130% from a year ago.\n\n“Demand for Blackwell is amazing as reasoning AI adds another scaling law — increasing co",
+      "evidence_type": "search_snippet"
+    },
+    {
+      "title": "NVIDIA sets Q4 and fiscal year 2025 earnings call for Feb 26 By Investing.com",
+      "url": "https://www.investing.com/news/company-news/nvidia-sets-q4-and-fiscal-year-2025-earnings-call-for-feb-26-93CH-3838295",
+      "snippet": "SANTA CLARA, Calif. - NVIDIA Corporation (NASDAQ:NVDA), a global leader in accelerated computing with impressive gross profit margins of 75.86% and trailing twelve-month revenue of $113.27 billion, has announced it will hold a conference call on Wednesday, February 26, to discuss its financial resul",
+      "evidence_type": "search_snippet"
+    },
+    {
+      "title": "AMD Reports Fourth-Quarter and Full-Year 2025 Financial Results - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-reports-fourth-quarter-and-full-year-2025-fina",
+      "snippet": "For the full year 2025, AMD reported record revenue of $34.6 billion, gross margin of 50%, operating income of $3.7 billion, net income of $4.3 billion, and diluted earnings per share of $2.65. On a non-GAAP(\\) basis, gross margin was 52%, operating income was a record $7.8 billion, net income was a",
+      "evidence_type": "search_snippet"
+    },
+    {
+      "title": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results",
+      "snippet": "AMD Reports Fourth Quarter and Full Year 2025 Financial Results :: Advanced Micro Devices, Inc. (AMD)\nAMD Reports Fourth Quarter and Full Year 2025 Financial Results\nFebruary 03, 2026 4:15 pm EST\nDownload as PDF\nRelated Documents\nEarnings Webcast\nAudio\nTranscript\nSlide Presentation\nPDF\nFinancial Tables\nPDF\nXLSX\n10-K\nHTML\nPDF\nXBRL Zip\n10-K/A\nHTML\nPDF\nXBRL Zip\nSANTA CLARA, Calif., Feb. 03, 2026 (GLOBE NEWSWIRE) -- AMD (NASDAQ:AMD) today announced financial results for the fourth quarter and full year of 2025. Fourth quarter revenue was a record $10.3 billion, gross margin was 54%, operating income was $1.8 billion, net income was $1.5 billion and diluted earnings per share was $0.92. On a non-GAAP\n(*)\nbasis, gross margin was 57%, operating income was a record $2.9 billion, net income was a record $2.5 billion and diluted earnings per share was a record $1.53.\nFor the full year 2025, AMD reported record revenue of $34.6 billion, gross margin of 50%, operating income of $3.7 billion, net income of $4.3 billion, and diluted earnings per share of $2.65. On a non-GAAP\n(*)\nbasis, gross margin was 52%, operating income was a record $7.8 billion, net income was a record $6.8 billion and diluted earnings per share was a record $4.17.\n“2025 was a defining year for AMD, with record revenue and earnings driven by strong execution and broad-based demand for our high-performance and AI platforms,” said Dr. Lisa Su, AMD chair and CEO. “We are entering 2026 with strong momentum across our business, led by accelerating adoption of our high-performance EPYC and Ryzen CPUs and the rapid scaling of our data center AI franchise.”\n“Our record fourth quarter and full-year results demonstrate AMD’s ability to deliver profitable growth at scale,” said Jean Hu, AMD executive vice president, CFO and treasurer. “We achieved record non-GAAP operating income and free cash flow, while increasing our strategic investments to support long-term growth across our high-performance and adaptive computing product portfolio.”\nGAAP Quarterly Financial Results\nQ4 2025\nQ4 2024\nY/Y\nQ3 2025\nQ/Q\nRevenue ($M)\n$10,270\n$7,658\nUp 34%\n$9,246\nUp 11%\nGross profit ($M)\n$5,577\n$3,882\nUp 44%\n$4,780\nUp 17%\nGross margin\n54%\n51%\nUp 3 ppts\n52%\nUp 2 ppts\nOperating expenses ($M)\n$3,825\n$3,011\nUp 27%\n$3,510\nUp 9%\nOperating income ($M)\n$1,752\n$871\nUp 101%\n$1,270\nUp 38%\nOperating margin\n17%\n11%\nUp 6 ppts\n14%\nUp 3 ppts\nNet income ($M)\n$1,511\n$482\nUp 213%\n$1,243\nUp 22%\nDiluted earnings per share\n$0.92\n$0.29\nUp 217%\n$0.75\nU\n...[truncated]",
+      "evidence_type": "webpage_content"
+    },
+    {
+      "title": "AMD",
+      "url": "https://tavily.com/knowledge/company/iBVTij6UDHXj",
+      "snippet": "# AMD\nID: iBVTij6UDHXj\nWebsite: www.amd.com\nHeadquarters: Santa Clara, California, United States\nLinkedIn: www.linkedin.com/company/amd · 2,571,766 followers\nIndustry: Semiconductor Manufacturing\nIndustry codes: SIC 36, 367, NAICS 33, 334\nCompany type: Public Company\nFounded: 1969\nBusiness model: B2",
+      "evidence_type": "search_snippet"
+    },
+    {
+      "title": "amd-20251227",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm",
+      "snippet": "In 2025, we delivered strong annual revenue growth with net revenue increasing 34% to $34.6 billion, compared to $25.8 billion in 2024. This growth was driven by the performance of our Data Center and Client and Gaming segments. Data Center net revenue of $16.6 billion increased by 32% compared to $",
+      "evidence_type": "search_snippet"
+    },
+    {
+      "title": "AMD to report fiscal Q4 and full-year 2025 results Feb. 3 | AMD Stock News",
+      "url": "https://www.stocktitan.net/news/AMD/amd-to-report-fiscal-fourth-quarter-and-full-year-2025-financial-rjqa9evwjvai.html",
+      "snippet": "Feb 3, 2026\n\nFiscal Q4 and full year 2025 results after market close\n\nEarnings call time\n\n5:00 p.m. EST / 2:00 p.m. PST\n\nConference call to discuss Q4 and 2025 results\n\nConference date\n\nMar 3, 2026\n\nMorgan Stanley Technology, Media & Telecom Conference presentation\n\nQ3 2025 revenue\n\n$9.246 billion",
+      "evidence_type": "search_snippet"
+    }
+  ],
+  "task_completion_status": "Completed",
+  "limitations": [
+    "7 cited source(s) are supported only by Tavily search snippets; their webpages were not successfully read."
+  ],
+  "generated_at": "2026-11-26T15:31:21.863867+00:00"
+}
